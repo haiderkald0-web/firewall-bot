@@ -15,7 +15,8 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 # ضع التوكن الخاص ببوتك هنا فقط
-BOT_TOKEN = "8700039216:AAHMJhBc_CW2Bl6nBhT8rKoOC44iPOCjpuM"
+import os
+BOT_TOKEN = os.environ.get("BOT_TOKEN")
 
 SCAN_MODULES = [
     "🔍 فحص الذاكرة المؤقتة (RAM)...",
